@@ -71,7 +71,7 @@
             listLog.ItemHeight = 15;
             listLog.Location = new Point(12, 238);
             listLog.Name = "listLog";
-            listLog.Size = new Size(710, 379);
+            listLog.Size = new Size(714, 379);
             listLog.TabIndex = 3;
             // 
             // label1
@@ -98,11 +98,11 @@
             // 
             label3.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             label3.AutoSize = true;
-            label3.Location = new Point(386, 9);
+            label3.Location = new Point(591, 9);
             label3.Name = "label3";
-            label3.Size = new Size(344, 15);
+            label3.Size = new Size(135, 15);
             label3.TabIndex = 6;
-            label3.Text = "Пасхалка: Введите МОМО (только не пугайтесь пожалуйста )";
+            label3.Text = "Пасхалка: Введите МЯУ";
             // 
             // MainForm
             // 

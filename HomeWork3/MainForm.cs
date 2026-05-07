@@ -65,7 +65,7 @@ namespace HomeWork3
                 MessageBox.Show($"Ошибка: {ex.Message}");
             }
 
-            if (message.ToLower() == "момо")
+            if (message.ToLower() == "мяу")
             {
                 var form = new Secret();
                 form.ShowDialog();
