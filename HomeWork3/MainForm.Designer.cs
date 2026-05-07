@@ -34,11 +34,12 @@
             listLog = new ListBox();
             label1 = new Label();
             label2 = new Label();
+            label3 = new Label();
             SuspendLayout();
             // 
             // txtMessage
             // 
-            txtMessage.Location = new Point(12, 36);
+            txtMessage.Location = new Point(12, 50);
             txtMessage.Name = "txtMessage";
             txtMessage.Size = new Size(714, 23);
             txtMessage.TabIndex = 0;
@@ -47,7 +48,7 @@
             // 
             cmbChannel.FormattingEnabled = true;
             cmbChannel.Items.AddRange(new object[] { "Email", "SMS", "Push" });
-            cmbChannel.Location = new Point(12, 93);
+            cmbChannel.Location = new Point(12, 129);
             cmbChannel.Name = "cmbChannel";
             cmbChannel.Size = new Size(225, 23);
             cmbChannel.TabIndex = 1;
@@ -77,7 +78,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            label1.Location = new Point(12, 9);
+            label1.Location = new Point(12, 26);
             label1.Name = "label1";
             label1.Size = new Size(94, 21);
             label1.TabIndex = 4;
@@ -87,11 +88,21 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            label2.Location = new Point(12, 69);
+            label2.Location = new Point(12, 105);
             label2.Name = "label2";
             label2.Size = new Size(63, 21);
             label2.TabIndex = 5;
             label2.Text = "Каналы";
+            // 
+            // label3
+            // 
+            label3.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            label3.AutoSize = true;
+            label3.Location = new Point(386, 9);
+            label3.Name = "label3";
+            label3.Size = new Size(344, 15);
+            label3.TabIndex = 6;
+            label3.Text = "Пасхалка: Введите МОМО (только не пугайтесь пожалуйста )";
             // 
             // MainForm
             // 
@@ -99,6 +110,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Control;
             ClientSize = new Size(739, 648);
+            Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(listLog);
@@ -106,6 +118,7 @@
             Controls.Add(cmbChannel);
             Controls.Add(txtMessage);
             Name = "MainForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Сервис уведомлений";
             ResumeLayout(false);
             PerformLayout();
@@ -119,5 +132,6 @@
         private ListBox listLog;
         private Label label1;
         private Label label2;
+        private Label label3;
     }
 }

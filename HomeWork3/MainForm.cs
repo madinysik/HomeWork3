@@ -67,7 +67,8 @@ namespace HomeWork3
 
             if (message.ToLower() == "момо")
             {
-                MessageBox.Show("пасхалка");
+                var form = new Secret();
+                form.ShowDialog();
             }
         }
     }
